@@ -2,27 +2,33 @@
 
 **Software developer at [BCITZONE](https://bcitzone.com/)** · [LinkedIn](https://www.linkedin.com/in/tanviralamsiyam)
 
-I build desktop and web applications for shops, clinics and classrooms. I'm especially interested in keeping records consistent when a device goes offline, a payment changes or two people need the same resource.
+I build desktop, mobile and web applications for shops, clinics and classrooms. My work includes digital storefronts, offline checkout, appointment scheduling and personal finance.
 
-## Selected work
+## [Try my projects in your browser →](https://tanvirsiyamm.github.io/)
 
-| Application | What I built | Try the code |
+Start with [PISTAR](https://tanvirsiyamm.github.io/#pistar). Add a product, complete a mock checkout and download a sample receipt. No installation or sign-in required.
+
+| Open demo | What to try | Original application stack |
 | :--- | :--- | :--- |
-| **Bangla Express POS** | Checkout and inventory software with desktop and Android clients, SQLite storage and local network synchronization. | [Inventory ledger](https://github.com/tanvirsiyamm/inventory-ledger-demo) |
-| **Bangla Express Medi** | A clinic workspace for reception queues, appointments, prescriptions, billing and printed documents. | [Clinic queue](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/clinic-queue-demo) |
-| **English Excella** | Online classes and in-person coaching with student, teacher and guardian portals. | [Exam conflict checker](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/exam-schedule-checker) |
-| **Money Tracker** | Monthly budgets, transaction records and savings plans connected to a twelve-month overview. | [Budget in paisa](https://github.com/tanvirsiyamm/budget-in-paisa) |
+| [PISTAR · E-commerce](https://tanvirsiyamm.github.io/#pistar) | Browse digital downloads, adjust quantities and complete a mock checkout. | Express, EJS, SQLite |
+| [Bangla Express POS](https://tanvirsiyamm.github.io/#pos) | Record a sale, retry the receipt and check the stock count. | Electron, SQLite |
+| [POS · Web](https://tanvirsiyamm.github.io/#pos-web) | Combine two tills in a daily sales report. | Node.js, Express |
+| [POS · Android](https://tanvirsiyamm.github.io/#pos-mobile) | Queue a barcode sale offline, then reconnect and sync. | Capacitor, JavaScript |
+| [Bangla Express Medi](https://tanvirsiyamm.github.io/#medi) | Check in a visitor and call the next ticket. | React, TypeScript, Electron |
+| [Medi · Booking Inbox](https://tanvirsiyamm.github.io/#booking) | Request a time slot and confirm it at reception. | React, TypeScript, PHP |
+| [English Excella](https://tanvirsiyamm.github.io/#excella) | Schedule an exam and catch room or group conflicts. | Node.js, EJS, SQLite |
+| [BCITZONE](https://tanvirsiyamm.github.io/#bcitzone) | Choose a software service and draft a project request. | Express, EJS, PHP |
+| [Money Tracker](https://tanvirsiyamm.github.io/#tracker) | Add an expense and track the monthly balance in taka. | JavaScript, SQLite |
+| [Birthday Messenger](https://tanvirsiyamm.github.io/#messenger) | Switch between two guests in a simulated conversation. | Express, EJS, SQLite |
 
-## What happens when a till sends the same sale twice?
+These demos are simplified, AI-assisted examples of workflows from my projects. They use fictional data and reset when you leave. Production source and operational records stay private.
 
-A shop has ten pens. A cashier sells three, the network drops, and the till sends the sale again. The stock count should still be **seven**.
+## A closer look at the code
 
-In the [ledger example](https://github.com/tanvirsiyamm/inventory-ledger-demo/blob/main/index.js), each stock movement has an ID. A duplicate with matching details is safe to ignore. A duplicate with a different quantity is a conflict. The [tests](https://github.com/tanvirsiyamm/inventory-ledger-demo/blob/main/index.test.js) also show what happens if one half of an exchange fails.
+A shop has ten pens. A cashier sells three, the network drops, and the till sends the same receipt again. The stock count should still be **seven**. [Try the retry](https://tanvirsiyamm.github.io/#pos) or [read the ledger tests](https://github.com/tanvirsiyamm/inventory-ledger-demo/blob/main/index.test.js).
 
-## Tools I use
-
-- **Desktop and mobile** · TypeScript, React, Electron, Capacitor
-- **Web** · JavaScript, Node.js, Express, EJS, PHP
-- **Storage and reporting** · SQLite, SQL.js, ExcelJS, PDFKit
-
-The four examples are small, AI-assisted demonstrations of problems from my projects. Each includes sample data and tests you can run with Node.js. Production applications and operational records stay private.
+- [Inventory ledger](https://github.com/tanvirsiyamm/inventory-ledger-demo) · duplicate events and atomic exchanges
+- [Budget in paisa](https://github.com/tanvirsiyamm/budget-in-paisa) · exact arithmetic for decimal currency inputs
+- [Clinic queue](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/clinic-queue-demo) · ticket states and cancellation
+- [Exam timetable](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/exam-schedule-checker) · overlapping sessions and adjacent time slots
+- [Demo gallery](https://github.com/tanvirsiyamm/tanvirsiyamm.github.io) · browser interactions and automated tests
