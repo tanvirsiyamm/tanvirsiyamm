@@ -1,24 +1,28 @@
 # Tanvir Alam Siyam
 
-I build desktop and web applications for shops, clinics and classrooms. I’m especially interested in how software keeps records consistent when a sale changes, a device goes offline or a user switches from a desktop to a phone.
+**Software developer at [BCITZONE](https://bcitzone.com/)** · [LinkedIn](https://www.linkedin.com/in/tanviralamsiyam)
 
-## Selected projects
+I build desktop and web applications for shops, clinics and classrooms. I'm especially interested in keeping records consistent when a device goes offline, a payment changes or two people need the same resource.
 
-| Project | What I built | Engineering focus |
+## Selected work
+
+| Application | What I built | Try the code |
 | :--- | :--- | :--- |
-| **Bangla Express POS** | A checkout and inventory system with desktop and Android clients | SQLite storage, inventory ledgers, LAN synchronization and recovery tests |
-| **Bangla Express Medi** | A clinic workspace for appointments, queues, prescriptions and billing | React and TypeScript views, Electron and printable documents |
-| **English Excella** | An education platform for online classes and in-person coaching | Student, teacher and guardian portals, exam scheduling and media processing |
-| **Money Tracker** | A personal finance application connecting monthly budgets to an annual plan | Amounts in integer paisa, recurring plans and automated checks |
+| **Bangla Express POS** | Checkout and inventory software with desktop and Android clients, SQLite storage and local network synchronization. | [Inventory ledger](https://github.com/tanvirsiyamm/inventory-ledger-demo) |
+| **Bangla Express Medi** | A clinic workspace for reception queues, appointments, prescriptions, billing and printed documents. | [Clinic queue](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/clinic-queue-demo) |
+| **English Excella** | Online classes and in-person coaching with student, teacher and guardian portals. | [Exam conflict checker](https://github.com/tanvirsiyamm/tanvirsiyamm/tree/main/examples/exam-schedule-checker) |
+| **Money Tracker** | Monthly budgets, transaction records and savings plans connected to a twelve-month overview. | [Budget in paisa](https://github.com/tanvirsiyamm/budget-in-paisa) |
 
-## How I approach a problem
+## What happens when a till sends the same sale twice?
 
-Take a sale that gets edited after checkout. The invoice needs to change, the stock count needs to reflect the difference, and a second device must be able to catch up. In Bangla Express POS, I work on these concerns separately through bill validation, an inventory ledger and a queue for LAN updates. I use tests for cases like a held checkout or a restored backup.
+A shop has ten pens. A cashier sells three, the network drops, and the till sends the sale again. The stock count should still be **seven**.
+
+In the [ledger example](https://github.com/tanvirsiyamm/inventory-ledger-demo/blob/main/index.js), each stock movement has an ID. A duplicate with matching details is safe to ignore. A duplicate with a different quantity is a conflict. The [tests](https://github.com/tanvirsiyamm/inventory-ledger-demo/blob/main/index.test.js) also show what happens if one half of an exchange fails.
 
 ## Tools I use
 
-**Applications** · TypeScript, JavaScript, React, Electron, Capacitor  
-**Web** · Node.js, Express, EJS, PHP  
-**Data and documents** · SQLite, SQL.js, ExcelJS, PDFKit
+- **Desktop and mobile** · TypeScript, React, Electron, Capacitor
+- **Web** · JavaScript, Node.js, Express, EJS, PHP
+- **Storage and reporting** · SQLite, SQL.js, ExcelJS, PDFKit
 
-I keep production source code and operational data private. My public examples use sample records.
+The four examples are small, AI-assisted demonstrations of problems from my projects. Each includes sample data and tests you can run with Node.js. Production applications and operational records stay private.
